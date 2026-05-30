@@ -1,0 +1,21 @@
+{
+  "name": "money-message-sender",
+  "version": "1.0.0",
+  "description": "Sale notification service — sends email alerts on purchase events",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@sendgrid/mail": "^8.1.3",
+    "express": "^4.19.2",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
